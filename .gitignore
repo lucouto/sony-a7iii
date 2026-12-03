@@ -1,0 +1,18 @@
+# third-party binaries (not ours to redistribute)
+*.exe
+*.dll
+*.sys
+re-zadig/embedded/
+# analysis artefacts with local paths / redundant upstream copies
+*.evidence.json
+re-zadig/wdi_install_driver.c
+re-pmca/pmca-modules/
+re-pmca/updatershell/
+# build / env
+.build/
+.venv/
+__pycache__/
+*.pyc
+a7tweaks/backups/
+.DS_Store
+.swiftpm/

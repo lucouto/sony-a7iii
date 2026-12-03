@@ -1,0 +1,7 @@
+pyusb
+pycryptodomex
+tlslite-ng
+pyyaml
+certifi
+asn1crypto
+axmlparserpy==0.0.4
